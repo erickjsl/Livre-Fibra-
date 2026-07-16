@@ -1,0 +1,6 @@
+{
+  "name": "Livre Fibra - Copiloto de Vendas",
+  "description": "Plataforma de capacitação de vendas e gerador de propostas e campanhas de marketing inteligentes para representantes da Livre Fibra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
